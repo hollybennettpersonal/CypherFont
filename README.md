@@ -3,9 +3,15 @@ A font scrambler- switches around the mapping of glyphs and unicode characters, 
 
 # TODO
 Cyrillic, Hiragana, Katakana, Kanji, Mandarin, Hangul, Arabic support incoming
-Better scrambling algorithm- Current algorithm is a one-to-one cypher, and pretty trivial to decrypt the unicode. 
+
+Better scrambling algorithm- Current algorithm is a one-to-one cypher, and pretty trivial to decrypt the unicode
+
 Automatic sound file generation
+
 Github page for file upload
+
 .odf support
+
 .woff
+
 .woff2
