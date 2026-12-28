@@ -1,9 +1,9 @@
 # CypherFont
-A font scrambler- switches around the mapping of glyphs and unicode characters, so people can read your website but scrapers and LLMs can't. Also prevents visually impaired people from reading- make sure to include a sound file containing the text of your website to maintain access. Lightweight framework compatible with flask and static webhosting. Currently only supports .ttf format.
+A font scrambler- switches around the mapping of glyphs and unicode characters, so people can read your website but scrapers and LLMs can't. Also prevents visually impaired people from using screen readers- make sure to include a sound file containing the text of your website to maintain access. Lightweight framework compatible with flask and static webhosting. Currently only supports .ttf format.
 
 Use scramble_characters in scramble_font.py to do the scrambling. Example fonts not included due to liscensing.
 
-
+Written for python 3.13, should work for python=<3.11
 
 Currently supported scripts:
 Cyrillic
