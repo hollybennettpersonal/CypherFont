@@ -1,17 +1,20 @@
 # CypherFont
-A font scrambler- switches around the mapping of glyphs and unicode characters, so people can read your website but scrapers and LLMs can't. Also prevents visually impaired people from reading- make sure to include a sound file containing the text of your website to maintain access. Lightweight framework compatible with flask and static webhosting. Currently only supports latin characters on .ttf file format. 
+A font scrambler- switches around the mapping of glyphs and unicode characters, so people can read your website but scrapers and LLMs can't. Also prevents visually impaired people from reading- make sure to include a sound file containing the text of your website to maintain access. Lightweight framework compatible with flask and static webhosting. Currently only supports .ttf format.
 
-# TODO
-Cyrillic, Hiragana, Katakana, Kanji, Mandarin, Hangul, Arabic support incoming
+Use scramble_characters in scramble_font.py to do the scrambling. Example fonts not included due to liscensing.
 
-Better scrambling algorithm- Current algorithm is a one-to-one cypher, and pretty trivial to decrypt the unicode
 
-Automatic sound file generation
 
-Github page for file upload
+Currently supported scripts:
+Cyrillic
+Latin
+Mandarin (simp.)
+Hiranga, Katakana, Kanji
+Hangul
 
-.odf support
+Scripts on the to-do list:
+Arabic
+Devanagari
+Persian
+Urdu
 
-.woff
-
-.woff2
